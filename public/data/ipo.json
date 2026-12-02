@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02 03:18 IST",
+  "lastUpdated": "2026-12-02 13:38 IST",
   "ipos": [
     {
       "company": "Matangi Rubber Limited",
@@ -58,7 +58,7 @@
       "status": "current",
       "source": "NSE",
       "gmpPct": null,
-      "gmpRs": 17.0,
+      "gmpRs": 15.0,
       "board": "Mainboard",
       "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
       "moat": null,
@@ -81,7 +81,7 @@
       "status": "current",
       "source": "NSE",
       "gmpPct": null,
-      "gmpRs": 2.0,
+      "gmpRs": 1.0,
       "board": "Mainboard",
       "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
       "moat": null,
@@ -104,11 +104,56 @@
       "status": "upcoming",
       "source": "NSE",
       "gmpPct": null,
-      "gmpRs": 165.0,
+      "gmpRs": 183.0,
       "board": "Mainboard",
       "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
       "moat": null,
       "verdict": null,
+      "pros": [
+        "No standout quantitative positives yet"
+      ],
+      "cons": [
+        "No quantitative red flags in tracked parameters"
+      ]
+    },
+    {
+      "company": "Integris Medtech Limited",
+      "symbol": "INTEGRIS",
+      "priceBand": "Rs.450 to Rs.473",
+      "issueSizeCr": 1143.3,
+      "qibSubscription": null,
+      "openDate": "04-Dec-2026",
+      "closeDate": "08-Dec-2026",
+      "status": "upcoming",
+      "source": "NSE",
+      "gmpPct": null,
+      "gmpRs": 22.0,
+      "board": "Mainboard",
+      "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
+      "moat": null,
+      "verdict": null,
+      "pros": [
+        "No standout quantitative positives yet"
+      ],
+      "cons": [
+        "No quantitative red flags in tracked parameters"
+      ]
+    },
+    {
+      "company": "TMC Transformers (India) Limited",
+      "symbol": "TMCINDIA",
+      "priceBand": "Rs.611 to Rs.642",
+      "issueSizeCr": 578.1,
+      "qibSubscription": null,
+      "openDate": "04-Dec-2026",
+      "closeDate": "08-Dec-2026",
+      "status": "upcoming",
+      "source": "NSE",
+      "gmpPct": null,
+      "gmpRs": null,
+      "moat": null,
+      "verdict": null,
+      "gmpSource": null,
       "pros": [
         "No standout quantitative positives yet"
       ],
