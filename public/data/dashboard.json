@@ -1,36 +1,36 @@
 {
-  "lastUpdated": "2026-12-02 13:38 IST",
+  "lastUpdated": "2026-12-03 08:25 IST",
   "signals": [
     {
       "name": "GIFT Nifty",
-      "value": 25618.2,
-      "changePct": -1.06,
+      "value": 25670.0,
+      "changePct": -0.86,
       "signal": "SELL",
-      "slot": "close",
+      "slot": "open",
       "source": "NSE IX (proxy: Nifty 50, Yahoo Finance)"
     },
     {
       "name": "Nasdaq Composite",
-      "value": 24800.1,
-      "changePct": 1.31,
-      "signal": "BUY",
-      "slot": "close",
+      "value": 24689.0,
+      "changePct": -0.45,
+      "signal": "HOLD",
+      "slot": "open",
       "source": "Yahoo Finance"
     },
     {
       "name": "Hang Seng",
-      "value": 22640.4,
-      "changePct": -0.7,
+      "value": 22528.7,
+      "changePct": -0.59,
       "signal": "SELL",
-      "slot": "close",
+      "slot": "open",
       "source": "Yahoo Finance"
     },
     {
       "name": "S&P 500",
-      "value": 7404.2,
-      "changePct": 0.81,
-      "signal": "BUY",
-      "slot": "close",
+      "value": 7401.3,
+      "changePct": -0.04,
+      "signal": "HOLD",
+      "slot": "open",
       "source": "Yahoo Finance"
     }
   ],
@@ -39,7 +39,7 @@
   "tracker": [
     {
       "month": "Jan",
-      "actualPct": 48.21
+      "actualPct": NaN
     },
     {
       "month": "Feb",
@@ -47,11 +47,11 @@
     },
     {
       "month": "Mar",
-      "actualPct": 20.11
+      "actualPct": 20.13
     },
     {
       "month": "Apr",
-      "actualPct": 37.64
+      "actualPct": NaN
     },
     {
       "month": "May",
@@ -59,7 +59,7 @@
     },
     {
       "month": "Jun",
-      "actualPct": -5.42
+      "actualPct": NaN
     },
     {
       "month": "Jul",
