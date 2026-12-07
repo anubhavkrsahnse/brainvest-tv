@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-05 00:49 IST",
+  "lastUpdated": "2026-12-07 19:29 IST",
   "ipos": [
     {
       "company": "Encube Ethicals Limited",
       "symbol": "ENCUBE",
-      "priceBand": "Rs.625 to Rs.657",
+      "priceBand": "Rs 625 to Rs.657",
       "issueSizeCr": 2085.8,
       "qibSubscription": null,
       "openDate": "03-Dec-2026",
@@ -12,7 +12,7 @@
       "status": "current",
       "source": "NSE",
       "gmpPct": null,
-      "gmpRs": 227.0,
+      "gmpRs": 228.0,
       "board": "Mainboard",
       "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
       "moat": null,
@@ -27,7 +27,7 @@
     {
       "company": "Integris Medtech Limited",
       "symbol": "INTEGRIS",
-      "priceBand": "Rs.450 to Rs.473",
+      "priceBand": "Rs 450 to Rs.473",
       "issueSizeCr": 617.0,
       "qibSubscription": null,
       "openDate": "04-Dec-2026",
@@ -35,7 +35,7 @@
       "status": "current",
       "source": "NSE",
       "gmpPct": null,
-      "gmpRs": 16.0,
+      "gmpRs": 12.0,
       "board": "Mainboard",
       "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
       "moat": null,
@@ -50,7 +50,7 @@
     {
       "company": "TMC Transformers (India) Limited",
       "symbol": "TMCINDIA",
-      "priceBand": "Rs.611 to Rs.642",
+      "priceBand": "Rs. 611 to Rs. 642",
       "issueSizeCr": 319.0,
       "qibSubscription": null,
       "openDate": "04-Dec-2026",
@@ -58,7 +58,7 @@
       "status": "current",
       "source": "NSE",
       "gmpPct": null,
-      "gmpRs": 29.0,
+      "gmpRs": 31.0,
       "board": "Mainboard",
       "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
       "moat": null,
@@ -73,7 +73,7 @@
     {
       "company": "Travelstack Tech Limited",
       "symbol": "TRAVELPLUS",
-      "priceBand": "Rs.166 to Rs.175",
+      "priceBand": "Rs. 166 to Rs. 175",
       "issueSizeCr": 364.5,
       "qibSubscription": null,
       "openDate": "04-Dec-2026",
@@ -81,7 +81,7 @@
       "status": "current",
       "source": "NSE",
       "gmpPct": null,
-      "gmpRs": 2.0,
+      "gmpRs": 1.0,
       "board": "Mainboard",
       "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
       "moat": null,
@@ -124,7 +124,7 @@
       "qibSubscription": null,
       "openDate": "07-Dec-2026",
       "closeDate": "09-Dec-2026",
-      "status": "upcoming",
+      "status": "current",
       "source": "NSE",
       "gmpPct": null,
       "gmpRs": null,
@@ -146,7 +146,7 @@
       "qibSubscription": null,
       "openDate": "07-Dec-2026",
       "closeDate": "09-Dec-2026",
-      "status": "upcoming",
+      "status": "current",
       "source": "NSE",
       "gmpPct": null,
       "gmpRs": null,
@@ -168,7 +168,7 @@
       "qibSubscription": null,
       "openDate": "07-Dec-2026",
       "closeDate": "09-Dec-2026",
-      "status": "upcoming",
+      "status": "current",
       "source": "NSE",
       "gmpPct": null,
       "gmpRs": null,
@@ -186,7 +186,7 @@
       "company": "Mehta Hitech Industries Limited",
       "symbol": "MEHTAHITEC",
       "priceBand": "Rs.225 to Rs.240",
-      "issueSizeCr": 153.5,
+      "issueSizeCr": 108.3,
       "qibSubscription": null,
       "openDate": "08-Dec-2026",
       "closeDate": "10-Dec-2026",
@@ -221,6 +221,72 @@
       "gmpSource": null,
       "pros": [
         "No standout quantitative positives yet"
+      ],
+      "cons": [
+        "No quantitative red flags in tracked parameters"
+      ]
+    },
+    {
+      "company": "InCred Holdings Limited",
+      "symbol": "INCRDFIN",
+      "priceBand": "Rs.123 to Rs.130",
+      "issueSizeCr": 1537.9,
+      "qibSubscription": null,
+      "openDate": "09-Dec-2026",
+      "closeDate": "11-Dec-2026",
+      "status": "upcoming",
+      "source": "NSE",
+      "gmpPct": null,
+      "gmpRs": null,
+      "moat": null,
+      "verdict": null,
+      "gmpSource": null,
+      "pros": [
+        "No standout quantitative positives yet"
+      ],
+      "cons": [
+        "No quantitative red flags in tracked parameters"
+      ]
+    },
+    {
+      "company": "Veritas Finance Limited",
+      "symbol": "VERITASFIN",
+      "priceBand": "Rs.333 to Rs.351",
+      "issueSizeCr": 1232.2,
+      "qibSubscription": null,
+      "openDate": "09-Dec-2026",
+      "closeDate": "11-Dec-2026",
+      "status": "upcoming",
+      "source": "NSE",
+      "gmpPct": null,
+      "gmpRs": null,
+      "moat": null,
+      "verdict": null,
+      "gmpSource": null,
+      "pros": [
+        "No standout quantitative positives yet"
+      ],
+      "cons": [
+        "No quantitative red flags in tracked parameters"
+      ]
+    },
+    {
+      "company": "Aditya Creative Ornaments Limited",
+      "symbol": "ACOL",
+      "priceBand": "Rs.101 to Rs.106",
+      "issueSizeCr": 55.1,
+      "qibSubscription": null,
+      "openDate": "09-Dec-2026",
+      "closeDate": "11-Dec-2026",
+      "status": "upcoming",
+      "source": "NSE",
+      "gmpPct": null,
+      "gmpRs": null,
+      "moat": null,
+      "verdict": null,
+      "gmpSource": null,
+      "pros": [
+        "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
       ],
       "cons": [
         "No quantitative red flags in tracked parameters"
