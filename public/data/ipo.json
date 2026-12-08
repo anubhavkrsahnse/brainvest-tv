@@ -1,98 +1,6 @@
 {
-  "lastUpdated": "2026-12-08 20:16 IST",
+  "lastUpdated": "2026-12-09 03:29 IST",
   "ipos": [
-    {
-      "company": "Integris Medtech Limited",
-      "symbol": "INTEGRIS",
-      "priceBand": "Rs 450 to Rs.473",
-      "issueSizeCr": 617.0,
-      "qibSubscription": null,
-      "openDate": "04-Dec-2026",
-      "closeDate": "08-Dec-2026",
-      "status": "current",
-      "source": "NSE",
-      "gmpPct": null,
-      "gmpRs": 6.0,
-      "board": "Mainboard",
-      "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
-      "moat": null,
-      "verdict": null,
-      "pros": [
-        "No standout quantitative positives yet"
-      ],
-      "cons": [
-        "No quantitative red flags in tracked parameters"
-      ]
-    },
-    {
-      "company": "TMC Transformers (India) Limited",
-      "symbol": "TMCINDIA",
-      "priceBand": "Rs. 611 to Rs. 642",
-      "issueSizeCr": 319.0,
-      "qibSubscription": null,
-      "openDate": "04-Dec-2026",
-      "closeDate": "08-Dec-2026",
-      "status": "current",
-      "source": "NSE",
-      "gmpPct": null,
-      "gmpRs": 15.0,
-      "board": "Mainboard",
-      "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
-      "moat": null,
-      "verdict": null,
-      "pros": [
-        "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
-      ],
-      "cons": [
-        "No quantitative red flags in tracked parameters"
-      ]
-    },
-    {
-      "company": "Travelstack Tech Limited",
-      "symbol": "TRAVELPLUS",
-      "priceBand": "Rs. 166 to Rs. 175",
-      "issueSizeCr": 364.5,
-      "qibSubscription": null,
-      "openDate": "04-Dec-2026",
-      "closeDate": "08-Dec-2026",
-      "status": "current",
-      "source": "NSE",
-      "gmpPct": null,
-      "gmpRs": 0.0,
-      "board": "Mainboard",
-      "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
-      "moat": null,
-      "verdict": null,
-      "pros": [
-        "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
-      ],
-      "cons": [
-        "No quantitative red flags in tracked parameters"
-      ]
-    },
-    {
-      "company": "Shree Balajee Tapes and Packaging Limited",
-      "symbol": "SBTAPES",
-      "priceBand": "Rs.114",
-      "issueSizeCr": 16.5,
-      "qibSubscription": null,
-      "openDate": "04-Dec-2026",
-      "closeDate": "08-Dec-2026",
-      "status": "current",
-      "source": "NSE",
-      "gmpPct": null,
-      "gmpRs": 0.0,
-      "board": null,
-      "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
-      "moat": null,
-      "verdict": null,
-      "pros": [
-        "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
-      ],
-      "cons": [
-        "No quantitative red flags in tracked parameters"
-      ]
-    },
     {
       "company": "Gujarat Victory Forgings Limited",
       "symbol": "GUJVICTORY",
@@ -127,10 +35,11 @@
       "status": "current",
       "source": "NSE",
       "gmpPct": null,
-      "gmpRs": null,
+      "gmpRs": 3.0,
+      "board": null,
+      "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
       "moat": null,
       "verdict": null,
-      "gmpSource": null,
       "pros": [
         "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
       ],
@@ -149,10 +58,11 @@
       "status": "current",
       "source": "NSE",
       "gmpPct": null,
-      "gmpRs": null,
+      "gmpRs": 15.0,
+      "board": null,
+      "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
       "moat": null,
       "verdict": null,
-      "gmpSource": null,
       "pros": [
         "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
       ],
@@ -212,7 +122,7 @@
       "qibSubscription": null,
       "openDate": "09-Dec-2026",
       "closeDate": "11-Dec-2026",
-      "status": "upcoming",
+      "status": "current",
       "source": "NSE",
       "gmpPct": null,
       "gmpRs": null,
@@ -234,7 +144,7 @@
       "qibSubscription": null,
       "openDate": "09-Dec-2026",
       "closeDate": "11-Dec-2026",
-      "status": "upcoming",
+      "status": "current",
       "source": "NSE",
       "gmpPct": null,
       "gmpRs": null,
@@ -256,7 +166,7 @@
       "qibSubscription": null,
       "openDate": "09-Dec-2026",
       "closeDate": "11-Dec-2026",
-      "status": "upcoming",
+      "status": "current",
       "source": "NSE",
       "gmpPct": null,
       "gmpRs": null,
@@ -278,7 +188,7 @@
       "qibSubscription": null,
       "openDate": "09-Dec-2026",
       "closeDate": "22-Dec-2026",
-      "status": "upcoming",
+      "status": "current",
       "source": "NSE",
       "gmpPct": null,
       "gmpRs": null,
