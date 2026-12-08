@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08 05:26 IST",
+  "lastUpdated": "2026-12-08 20:16 IST",
   "ipos": [
     {
       "company": "Integris Medtech Limited",
@@ -12,7 +12,7 @@
       "status": "current",
       "source": "NSE",
       "gmpPct": null,
-      "gmpRs": 12.0,
+      "gmpRs": 6.0,
       "board": "Mainboard",
       "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
       "moat": null,
@@ -35,7 +35,7 @@
       "status": "current",
       "source": "NSE",
       "gmpPct": null,
-      "gmpRs": 31.0,
+      "gmpRs": 15.0,
       "board": "Mainboard",
       "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
       "moat": null,
@@ -58,7 +58,7 @@
       "status": "current",
       "source": "NSE",
       "gmpPct": null,
-      "gmpRs": 1.0,
+      "gmpRs": 0.0,
       "board": "Mainboard",
       "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
       "moat": null,
@@ -104,7 +104,7 @@
       "status": "current",
       "source": "NSE",
       "gmpPct": null,
-      "gmpRs": 13.0,
+      "gmpRs": 7.0,
       "board": "Mainboard",
       "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
       "moat": null,
@@ -208,7 +208,7 @@
       "company": "InCred Holdings Limited",
       "symbol": "INCRDFIN",
       "priceBand": "Rs.123 to Rs.130",
-      "issueSizeCr": 1537.9,
+      "issueSizeCr": 1067.3,
       "qibSubscription": null,
       "openDate": "09-Dec-2026",
       "closeDate": "11-Dec-2026",
@@ -230,7 +230,7 @@
       "company": "Veritas Finance Limited",
       "symbol": "VERITASFIN",
       "priceBand": "Rs.333 to Rs.351",
-      "issueSizeCr": 1232.2,
+      "issueSizeCr": 858.0,
       "qibSubscription": null,
       "openDate": "09-Dec-2026",
       "closeDate": "11-Dec-2026",
@@ -252,7 +252,7 @@
       "company": "Aditya Creative Ornaments Limited",
       "symbol": "ACOL",
       "priceBand": "Rs.101 to Rs.106",
-      "issueSizeCr": 55.1,
+      "issueSizeCr": 48.8,
       "qibSubscription": null,
       "openDate": "09-Dec-2026",
       "closeDate": "11-Dec-2026",
@@ -265,6 +265,94 @@
       "gmpSource": null,
       "pros": [
         "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
+      ],
+      "cons": [
+        "No quantitative red flags in tracked parameters"
+      ]
+    },
+    {
+      "company": "Adani Enterprises Limited",
+      "symbol": "AELNCD4",
+      "priceBand": "Rs.1000",
+      "issueSizeCr": 500.0,
+      "qibSubscription": null,
+      "openDate": "09-Dec-2026",
+      "closeDate": "22-Dec-2026",
+      "status": "upcoming",
+      "source": "NSE",
+      "gmpPct": null,
+      "gmpRs": null,
+      "moat": null,
+      "verdict": null,
+      "gmpSource": null,
+      "pros": [
+        "No standout quantitative positives yet"
+      ],
+      "cons": [
+        "No quantitative red flags in tracked parameters"
+      ]
+    },
+    {
+      "company": "Social Worth Technologies Limited",
+      "symbol": "FIBE",
+      "priceBand": "Rs.170 to Rs.179",
+      "issueSizeCr": 1458.6,
+      "qibSubscription": null,
+      "openDate": "10-Dec-2026",
+      "closeDate": "14-Dec-2026",
+      "status": "upcoming",
+      "source": "NSE",
+      "gmpPct": null,
+      "gmpRs": null,
+      "moat": null,
+      "verdict": null,
+      "gmpSource": null,
+      "pros": [
+        "No standout quantitative positives yet"
+      ],
+      "cons": [
+        "No quantitative red flags in tracked parameters"
+      ]
+    },
+    {
+      "company": "Lalbaba Engineering Limited",
+      "symbol": "LALBABA",
+      "priceBand": "Rs.400 to Rs.422",
+      "issueSizeCr": 1020.2,
+      "qibSubscription": null,
+      "openDate": "10-Dec-2026",
+      "closeDate": "14-Dec-2026",
+      "status": "upcoming",
+      "source": "NSE",
+      "gmpPct": null,
+      "gmpRs": null,
+      "moat": null,
+      "verdict": null,
+      "gmpSource": null,
+      "pros": [
+        "No standout quantitative positives yet"
+      ],
+      "cons": [
+        "No quantitative red flags in tracked parameters"
+      ]
+    },
+    {
+      "company": "Oravel Stays Limited",
+      "symbol": "PRISMOYO",
+      "priceBand": "Rs 12 to Rs.13",
+      "issueSizeCr": 3629.3,
+      "qibSubscription": null,
+      "openDate": "11-Dec-2026",
+      "closeDate": "15-Dec-2026",
+      "status": "upcoming",
+      "source": "NSE",
+      "gmpPct": null,
+      "gmpRs": null,
+      "moat": null,
+      "verdict": null,
+      "gmpSource": null,
+      "pros": [
+        "No standout quantitative positives yet"
       ],
       "cons": [
         "No quantitative red flags in tracked parameters"
