@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09 03:29 IST",
+  "lastUpdated": "2026-12-09 22:41 IST",
   "ipos": [
     {
       "company": "Gujarat Victory Forgings Limited",
@@ -12,7 +12,7 @@
       "status": "current",
       "source": "NSE",
       "gmpPct": null,
-      "gmpRs": 7.0,
+      "gmpRs": 5.0,
       "board": "Mainboard",
       "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
       "moat": null,
@@ -58,7 +58,7 @@
       "status": "current",
       "source": "NSE",
       "gmpPct": null,
-      "gmpRs": 15.0,
+      "gmpRs": 12.0,
       "board": null,
       "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
       "moat": null,
@@ -206,7 +206,7 @@
       "company": "Social Worth Technologies Limited",
       "symbol": "FIBE",
       "priceBand": "Rs.170 to Rs.179",
-      "issueSizeCr": 1458.6,
+      "issueSizeCr": 1011.8,
       "qibSubscription": null,
       "openDate": "10-Dec-2026",
       "closeDate": "14-Dec-2026",
@@ -228,10 +228,32 @@
       "company": "Lalbaba Engineering Limited",
       "symbol": "LALBABA",
       "priceBand": "Rs.400 to Rs.422",
-      "issueSizeCr": 1020.2,
+      "issueSizeCr": 714.1,
       "qibSubscription": null,
       "openDate": "10-Dec-2026",
       "closeDate": "14-Dec-2026",
+      "status": "upcoming",
+      "source": "NSE",
+      "gmpPct": null,
+      "gmpRs": null,
+      "moat": null,
+      "verdict": null,
+      "gmpSource": null,
+      "pros": [
+        "No standout quantitative positives yet"
+      ],
+      "cons": [
+        "No quantitative red flags in tracked parameters"
+      ]
+    },
+    {
+      "company": "Atomberg Technologies Limited",
+      "symbol": "ATOMBERG",
+      "priceBand": "Rs.120 to Rs.127",
+      "issueSizeCr": 1354.5,
+      "qibSubscription": null,
+      "openDate": "11-Dec-2026",
+      "closeDate": "15-Dec-2026",
       "status": "upcoming",
       "source": "NSE",
       "gmpPct": null,
