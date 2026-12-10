@@ -1,75 +1,6 @@
 {
-  "lastUpdated": "2026-12-09 22:41 IST",
+  "lastUpdated": "2026-12-10 06:31 IST",
   "ipos": [
-    {
-      "company": "Gujarat Victory Forgings Limited",
-      "symbol": "GUJVICTORY",
-      "priceBand": "Rs.142 to Rs.152",
-      "issueSizeCr": 196.8,
-      "qibSubscription": null,
-      "openDate": "07-Dec-2026",
-      "closeDate": "09-Dec-2026",
-      "status": "current",
-      "source": "NSE",
-      "gmpPct": null,
-      "gmpRs": 5.0,
-      "board": "Mainboard",
-      "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
-      "moat": null,
-      "verdict": null,
-      "pros": [
-        "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
-      ],
-      "cons": [
-        "No quantitative red flags in tracked parameters"
-      ]
-    },
-    {
-      "company": "Shreyas Fabtech Limited",
-      "symbol": "SFABTECH",
-      "priceBand": "Rs.66 to Rs.70",
-      "issueSizeCr": 28.9,
-      "qibSubscription": null,
-      "openDate": "07-Dec-2026",
-      "closeDate": "09-Dec-2026",
-      "status": "current",
-      "source": "NSE",
-      "gmpPct": null,
-      "gmpRs": 3.0,
-      "board": null,
-      "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
-      "moat": null,
-      "verdict": null,
-      "pros": [
-        "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
-      ],
-      "cons": [
-        "No quantitative red flags in tracked parameters"
-      ]
-    },
-    {
-      "company": "Yogiraj Powertech Limited",
-      "symbol": "YOGIRAJ",
-      "priceBand": "Rs.81",
-      "issueSizeCr": 52.7,
-      "qibSubscription": null,
-      "openDate": "07-Dec-2026",
-      "closeDate": "09-Dec-2026",
-      "status": "current",
-      "source": "NSE",
-      "gmpPct": null,
-      "gmpRs": 12.0,
-      "board": null,
-      "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
-      "moat": null,
-      "verdict": null,
-      "pros": [
-        "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
-      ],
-      "cons": [
-        "No quantitative red flags in tracked parameters"
-      ]
-    },
     {
       "company": "Mehta Hitech Industries Limited",
       "symbol": "MEHTAHITEC",
@@ -82,9 +13,9 @@
       "source": "NSE",
       "gmpPct": null,
       "gmpRs": null,
+      "gmpSource": null,
       "moat": null,
       "verdict": null,
-      "gmpSource": null,
       "pros": [
         "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
       ],
@@ -104,9 +35,9 @@
       "source": "NSE",
       "gmpPct": null,
       "gmpRs": null,
+      "gmpSource": null,
       "moat": null,
       "verdict": null,
-      "gmpSource": null,
       "pros": [
         "No standout quantitative positives yet"
       ],
@@ -126,9 +57,9 @@
       "source": "NSE",
       "gmpPct": null,
       "gmpRs": null,
+      "gmpSource": null,
       "moat": null,
       "verdict": null,
-      "gmpSource": null,
       "pros": [
         "No standout quantitative positives yet"
       ],
@@ -148,9 +79,9 @@
       "source": "NSE",
       "gmpPct": null,
       "gmpRs": null,
+      "gmpSource": null,
       "moat": null,
       "verdict": null,
-      "gmpSource": null,
       "pros": [
         "No standout quantitative positives yet"
       ],
@@ -170,11 +101,55 @@
       "source": "NSE",
       "gmpPct": null,
       "gmpRs": null,
+      "gmpSource": null,
       "moat": null,
       "verdict": null,
-      "gmpSource": null,
       "pros": [
         "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
+      ],
+      "cons": [
+        "No quantitative red flags in tracked parameters"
+      ]
+    },
+    {
+      "company": "Social Worth Technologies Limited",
+      "symbol": "FIBE",
+      "priceBand": "Rs.170 to Rs.179",
+      "issueSizeCr": 1011.8,
+      "qibSubscription": null,
+      "openDate": "10-Dec-2026",
+      "closeDate": "14-Dec-2026",
+      "status": "current",
+      "source": "NSE",
+      "gmpPct": null,
+      "gmpRs": null,
+      "gmpSource": null,
+      "moat": null,
+      "verdict": null,
+      "pros": [
+        "No standout quantitative positives yet"
+      ],
+      "cons": [
+        "No quantitative red flags in tracked parameters"
+      ]
+    },
+    {
+      "company": "Lalbaba Engineering Limited",
+      "symbol": "LALBABA",
+      "priceBand": "Rs.400 to Rs.422",
+      "issueSizeCr": 714.1,
+      "qibSubscription": null,
+      "openDate": "10-Dec-2026",
+      "closeDate": "14-Dec-2026",
+      "status": "current",
+      "source": "NSE",
+      "gmpPct": null,
+      "gmpRs": null,
+      "gmpSource": null,
+      "moat": null,
+      "verdict": null,
+      "pros": [
+        "No standout quantitative positives yet"
       ],
       "cons": [
         "No quantitative red flags in tracked parameters"
@@ -192,53 +167,9 @@
       "source": "NSE",
       "gmpPct": null,
       "gmpRs": null,
+      "gmpSource": null,
       "moat": null,
       "verdict": null,
-      "gmpSource": null,
-      "pros": [
-        "No standout quantitative positives yet"
-      ],
-      "cons": [
-        "No quantitative red flags in tracked parameters"
-      ]
-    },
-    {
-      "company": "Social Worth Technologies Limited",
-      "symbol": "FIBE",
-      "priceBand": "Rs.170 to Rs.179",
-      "issueSizeCr": 1011.8,
-      "qibSubscription": null,
-      "openDate": "10-Dec-2026",
-      "closeDate": "14-Dec-2026",
-      "status": "upcoming",
-      "source": "NSE",
-      "gmpPct": null,
-      "gmpRs": null,
-      "moat": null,
-      "verdict": null,
-      "gmpSource": null,
-      "pros": [
-        "No standout quantitative positives yet"
-      ],
-      "cons": [
-        "No quantitative red flags in tracked parameters"
-      ]
-    },
-    {
-      "company": "Lalbaba Engineering Limited",
-      "symbol": "LALBABA",
-      "priceBand": "Rs.400 to Rs.422",
-      "issueSizeCr": 714.1,
-      "qibSubscription": null,
-      "openDate": "10-Dec-2026",
-      "closeDate": "14-Dec-2026",
-      "status": "upcoming",
-      "source": "NSE",
-      "gmpPct": null,
-      "gmpRs": null,
-      "moat": null,
-      "verdict": null,
-      "gmpSource": null,
       "pros": [
         "No standout quantitative positives yet"
       ],
@@ -258,9 +189,9 @@
       "source": "NSE",
       "gmpPct": null,
       "gmpRs": null,
+      "gmpSource": null,
       "moat": null,
       "verdict": null,
-      "gmpSource": null,
       "pros": [
         "No standout quantitative positives yet"
       ],
@@ -280,9 +211,9 @@
       "source": "NSE",
       "gmpPct": null,
       "gmpRs": null,
+      "gmpSource": null,
       "moat": null,
       "verdict": null,
-      "gmpSource": null,
       "pros": [
         "No standout quantitative positives yet"
       ],
