@@ -1,50 +1,6 @@
 {
-  "lastUpdated": "2026-12-10 06:31 IST",
+  "lastUpdated": "2026-12-11 00:14 IST",
   "ipos": [
-    {
-      "company": "Mehta Hitech Industries Limited",
-      "symbol": "MEHTAHITEC",
-      "priceBand": "Rs.225 to Rs.240",
-      "issueSizeCr": 108.3,
-      "qibSubscription": null,
-      "openDate": "08-Dec-2026",
-      "closeDate": "10-Dec-2026",
-      "status": "current",
-      "source": "NSE",
-      "gmpPct": null,
-      "gmpRs": null,
-      "gmpSource": null,
-      "moat": null,
-      "verdict": null,
-      "pros": [
-        "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
-      ],
-      "cons": [
-        "No quantitative red flags in tracked parameters"
-      ]
-    },
-    {
-      "company": "Milestone Gears Limited",
-      "symbol": "MILEGEARS",
-      "priceBand": "Rs.211 to Rs.222",
-      "issueSizeCr": 718.1,
-      "qibSubscription": null,
-      "openDate": "08-Dec-2026",
-      "closeDate": "10-Dec-2026",
-      "status": "current",
-      "source": "NSE",
-      "gmpPct": null,
-      "gmpRs": null,
-      "gmpSource": null,
-      "moat": null,
-      "verdict": null,
-      "pros": [
-        "No standout quantitative positives yet"
-      ],
-      "cons": [
-        "No quantitative red flags in tracked parameters"
-      ]
-    },
     {
       "company": "InCred Holdings Limited",
       "symbol": "INCRDFIN",
@@ -57,9 +13,9 @@
       "source": "NSE",
       "gmpPct": null,
       "gmpRs": null,
-      "gmpSource": null,
       "moat": null,
       "verdict": null,
+      "gmpSource": null,
       "pros": [
         "No standout quantitative positives yet"
       ],
@@ -79,9 +35,9 @@
       "source": "NSE",
       "gmpPct": null,
       "gmpRs": null,
-      "gmpSource": null,
       "moat": null,
       "verdict": null,
+      "gmpSource": null,
       "pros": [
         "No standout quantitative positives yet"
       ],
@@ -101,11 +57,33 @@
       "source": "NSE",
       "gmpPct": null,
       "gmpRs": null,
-      "gmpSource": null,
       "moat": null,
       "verdict": null,
+      "gmpSource": null,
       "pros": [
         "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
+      ],
+      "cons": [
+        "No quantitative red flags in tracked parameters"
+      ]
+    },
+    {
+      "company": "Adani Enterprises Limited",
+      "symbol": "AELNCD4",
+      "priceBand": "Rs.1000",
+      "issueSizeCr": 500.0,
+      "qibSubscription": null,
+      "openDate": "09-Dec-2026",
+      "closeDate": "11-Dec-2026",
+      "status": "current",
+      "source": "NSE",
+      "gmpPct": null,
+      "gmpRs": null,
+      "moat": null,
+      "verdict": null,
+      "gmpSource": null,
+      "pros": [
+        "No standout quantitative positives yet"
       ],
       "cons": [
         "No quantitative red flags in tracked parameters"
@@ -123,9 +101,9 @@
       "source": "NSE",
       "gmpPct": null,
       "gmpRs": null,
-      "gmpSource": null,
       "moat": null,
       "verdict": null,
+      "gmpSource": null,
       "pros": [
         "No standout quantitative positives yet"
       ],
@@ -145,31 +123,9 @@
       "source": "NSE",
       "gmpPct": null,
       "gmpRs": null,
-      "gmpSource": null,
       "moat": null,
       "verdict": null,
-      "pros": [
-        "No standout quantitative positives yet"
-      ],
-      "cons": [
-        "No quantitative red flags in tracked parameters"
-      ]
-    },
-    {
-      "company": "Adani Enterprises Limited",
-      "symbol": "AELNCD4",
-      "priceBand": "Rs.1000",
-      "issueSizeCr": 500.0,
-      "qibSubscription": null,
-      "openDate": "09-Dec-2026",
-      "closeDate": "22-Dec-2026",
-      "status": "current",
-      "source": "NSE",
-      "gmpPct": null,
-      "gmpRs": null,
       "gmpSource": null,
-      "moat": null,
-      "verdict": null,
       "pros": [
         "No standout quantitative positives yet"
       ],
@@ -181,17 +137,17 @@
       "company": "Atomberg Technologies Limited",
       "symbol": "ATOMBERG",
       "priceBand": "Rs.120 to Rs.127",
-      "issueSizeCr": 1354.5,
+      "issueSizeCr": 733.3,
       "qibSubscription": null,
       "openDate": "11-Dec-2026",
       "closeDate": "15-Dec-2026",
-      "status": "upcoming",
+      "status": "current",
       "source": "NSE",
       "gmpPct": null,
       "gmpRs": null,
-      "gmpSource": null,
       "moat": null,
       "verdict": null,
+      "gmpSource": null,
       "pros": [
         "No standout quantitative positives yet"
       ],
@@ -203,19 +159,41 @@
       "company": "Oravel Stays Limited",
       "symbol": "PRISMOYO",
       "priceBand": "Rs 12 to Rs.13",
-      "issueSizeCr": 3629.3,
+      "issueSizeCr": 1996.6,
       "qibSubscription": null,
       "openDate": "11-Dec-2026",
       "closeDate": "15-Dec-2026",
+      "status": "current",
+      "source": "NSE",
+      "gmpPct": null,
+      "gmpRs": null,
+      "moat": null,
+      "verdict": null,
+      "gmpSource": null,
+      "pros": [
+        "No standout quantitative positives yet"
+      ],
+      "cons": [
+        "No quantitative red flags in tracked parameters"
+      ]
+    },
+    {
+      "company": "Dasra Healthcare Limited",
+      "symbol": "DASRA",
+      "priceBand": "Rs.184 to Rs.194",
+      "issueSizeCr": 72.8,
+      "qibSubscription": null,
+      "openDate": "15-Dec-2026",
+      "closeDate": "17-Dec-2026",
       "status": "upcoming",
       "source": "NSE",
       "gmpPct": null,
       "gmpRs": null,
-      "gmpSource": null,
       "moat": null,
       "verdict": null,
+      "gmpSource": null,
       "pros": [
-        "No standout quantitative positives yet"
+        "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
       ],
       "cons": [
         "No quantitative red flags in tracked parameters"
