@@ -1,97 +1,6 @@
 {
-  "lastUpdated": "2026-12-11 09:12 IST",
+  "lastUpdated": "2026-12-12 01:28 IST",
   "ipos": [
-    {
-      "company": "InCred Holdings Limited",
-      "symbol": "INCRDFIN",
-      "priceBand": "Rs.123 to Rs.130",
-      "issueSizeCr": 1067.3,
-      "qibSubscription": null,
-      "openDate": "09-Dec-2026",
-      "closeDate": "11-Dec-2026",
-      "status": "current",
-      "source": "NSE",
-      "gmpPct": null,
-      "gmpRs": 1.0,
-      "board": "Mainboard",
-      "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
-      "moat": null,
-      "verdict": null,
-      "pros": [
-        "No standout quantitative positives yet"
-      ],
-      "cons": [
-        "No quantitative red flags in tracked parameters"
-      ]
-    },
-    {
-      "company": "Veritas Finance Limited",
-      "symbol": "VERITASFIN",
-      "priceBand": "Rs.333 to Rs.351",
-      "issueSizeCr": 858.0,
-      "qibSubscription": null,
-      "openDate": "09-Dec-2026",
-      "closeDate": "11-Dec-2026",
-      "status": "current",
-      "source": "NSE",
-      "gmpPct": null,
-      "gmpRs": 3.0,
-      "board": "Mainboard",
-      "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
-      "moat": null,
-      "verdict": null,
-      "pros": [
-        "No standout quantitative positives yet"
-      ],
-      "cons": [
-        "No quantitative red flags in tracked parameters"
-      ]
-    },
-    {
-      "company": "Aditya Creative Ornaments Limited",
-      "symbol": "ACOL",
-      "priceBand": "Rs.101 to Rs.106",
-      "issueSizeCr": 48.8,
-      "qibSubscription": null,
-      "openDate": "09-Dec-2026",
-      "closeDate": "11-Dec-2026",
-      "status": "current",
-      "source": "NSE",
-      "gmpPct": null,
-      "gmpRs": 2.0,
-      "board": null,
-      "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
-      "moat": null,
-      "verdict": null,
-      "pros": [
-        "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
-      ],
-      "cons": [
-        "No quantitative red flags in tracked parameters"
-      ]
-    },
-    {
-      "company": "Adani Enterprises Limited",
-      "symbol": "AELNCD4",
-      "priceBand": "Rs.1000",
-      "issueSizeCr": 500.0,
-      "qibSubscription": null,
-      "openDate": "09-Dec-2026",
-      "closeDate": "11-Dec-2026",
-      "status": "current",
-      "source": "NSE",
-      "gmpPct": null,
-      "gmpRs": null,
-      "moat": null,
-      "verdict": null,
-      "gmpSource": null,
-      "pros": [
-        "No standout quantitative positives yet"
-      ],
-      "cons": [
-        "No quantitative red flags in tracked parameters"
-      ]
-    },
     {
       "company": "Social Worth Technologies Limited",
       "symbol": "FIBE",
@@ -102,16 +11,17 @@
       "closeDate": "14-Dec-2026",
       "status": "current",
       "source": "NSE",
-      "gmpPct": null,
-      "gmpRs": null,
+      "gmpPct": 1.12,
+      "gmpRs": 2.0,
+      "board": "Mainboard",
+      "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
       "moat": null,
       "verdict": null,
-      "gmpSource": null,
       "pros": [
         "No standout quantitative positives yet"
       ],
       "cons": [
-        "No quantitative red flags in tracked parameters"
+        "Muted GMP (+1.1%) \u2014 thin grey-market interest"
       ]
     },
     {
@@ -124,13 +34,14 @@
       "closeDate": "14-Dec-2026",
       "status": "current",
       "source": "NSE",
-      "gmpPct": null,
-      "gmpRs": null,
+      "gmpPct": 19.19,
+      "gmpRs": 81.0,
+      "board": "Mainboard",
+      "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
       "moat": null,
       "verdict": null,
-      "gmpSource": null,
       "pros": [
-        "No standout quantitative positives yet"
+        "Strong grey-market sentiment: GMP \u20b981 (+19.2% est. listing)"
       ],
       "cons": [
         "No quantitative red flags in tracked parameters"
@@ -146,13 +57,14 @@
       "closeDate": "15-Dec-2026",
       "status": "current",
       "source": "NSE",
-      "gmpPct": null,
-      "gmpRs": null,
+      "gmpPct": 32.28,
+      "gmpRs": 41.0,
+      "board": "Mainboard",
+      "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
       "moat": null,
       "verdict": null,
-      "gmpSource": null,
       "pros": [
-        "No standout quantitative positives yet"
+        "Strong grey-market sentiment: GMP \u20b941 (+32.3% est. listing)"
       ],
       "cons": [
         "No quantitative red flags in tracked parameters"
@@ -168,13 +80,36 @@
       "closeDate": "15-Dec-2026",
       "status": "current",
       "source": "NSE",
+      "gmpPct": 3.85,
+      "gmpRs": 0.5,
+      "board": "Mainboard",
+      "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
+      "moat": null,
+      "verdict": null,
+      "pros": [
+        "No standout quantitative positives yet"
+      ],
+      "cons": [
+        "Muted GMP (+3.9%) \u2014 thin grey-market interest"
+      ]
+    },
+    {
+      "company": "Alps Digital Devices Limited",
+      "symbol": "ADD",
+      "priceBand": "Rs.112 to Rs.118",
+      "issueSizeCr": 56.8,
+      "qibSubscription": null,
+      "openDate": "15-Dec-2026",
+      "closeDate": "17-Dec-2026",
+      "status": "upcoming",
+      "source": "NSE",
       "gmpPct": null,
       "gmpRs": null,
       "moat": null,
       "verdict": null,
       "gmpSource": null,
       "pros": [
-        "No standout quantitative positives yet"
+        "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
       ],
       "cons": [
         "No quantitative red flags in tracked parameters"
