@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11 00:14 IST",
+  "lastUpdated": "2026-12-11 09:12 IST",
   "ipos": [
     {
       "company": "InCred Holdings Limited",
@@ -12,10 +12,11 @@
       "status": "current",
       "source": "NSE",
       "gmpPct": null,
-      "gmpRs": null,
+      "gmpRs": 1.0,
+      "board": "Mainboard",
+      "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
       "moat": null,
       "verdict": null,
-      "gmpSource": null,
       "pros": [
         "No standout quantitative positives yet"
       ],
@@ -34,10 +35,11 @@
       "status": "current",
       "source": "NSE",
       "gmpPct": null,
-      "gmpRs": null,
+      "gmpRs": 3.0,
+      "board": "Mainboard",
+      "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
       "moat": null,
       "verdict": null,
-      "gmpSource": null,
       "pros": [
         "No standout quantitative positives yet"
       ],
@@ -56,10 +58,11 @@
       "status": "current",
       "source": "NSE",
       "gmpPct": null,
-      "gmpRs": null,
+      "gmpRs": 2.0,
+      "board": null,
+      "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
       "moat": null,
       "verdict": null,
-      "gmpSource": null,
       "pros": [
         "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
       ],
