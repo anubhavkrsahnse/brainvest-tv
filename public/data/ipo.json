@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12 01:28 IST",
+  "lastUpdated": "2026-12-12 09:04 IST",
   "ipos": [
     {
       "company": "Social Worth Technologies Limited",
@@ -11,8 +11,8 @@
       "closeDate": "14-Dec-2026",
       "status": "current",
       "source": "NSE",
-      "gmpPct": 1.12,
-      "gmpRs": 2.0,
+      "gmpPct": 2.23,
+      "gmpRs": 4.0,
       "board": "Mainboard",
       "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
       "moat": null,
@@ -21,7 +21,7 @@
         "No standout quantitative positives yet"
       ],
       "cons": [
-        "Muted GMP (+1.1%) \u2014 thin grey-market interest"
+        "Muted GMP (+2.2%) \u2014 thin grey-market interest"
       ]
     },
     {
@@ -34,14 +34,14 @@
       "closeDate": "14-Dec-2026",
       "status": "current",
       "source": "NSE",
-      "gmpPct": 19.19,
-      "gmpRs": 81.0,
+      "gmpPct": 18.96,
+      "gmpRs": 80.0,
       "board": "Mainboard",
       "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
       "moat": null,
       "verdict": null,
       "pros": [
-        "Strong grey-market sentiment: GMP \u20b981 (+19.2% est. listing)"
+        "Strong grey-market sentiment: GMP \u20b980 (+19.0% est. listing)"
       ],
       "cons": [
         "No quantitative red flags in tracked parameters"
@@ -57,14 +57,14 @@
       "closeDate": "15-Dec-2026",
       "status": "current",
       "source": "NSE",
-      "gmpPct": 32.28,
-      "gmpRs": 41.0,
+      "gmpPct": 39.37,
+      "gmpRs": 50.0,
       "board": "Mainboard",
       "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
       "moat": null,
       "verdict": null,
       "pros": [
-        "Strong grey-market sentiment: GMP \u20b941 (+32.3% est. listing)"
+        "Strong grey-market sentiment: GMP \u20b950 (+39.4% est. listing)"
       ],
       "cons": [
         "No quantitative red flags in tracked parameters"
@@ -80,8 +80,8 @@
       "closeDate": "15-Dec-2026",
       "status": "current",
       "source": "NSE",
-      "gmpPct": 3.85,
-      "gmpRs": 0.5,
+      "gmpPct": 3.46,
+      "gmpRs": 0.45,
       "board": "Mainboard",
       "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
       "moat": null,
@@ -90,7 +90,7 @@
         "No standout quantitative positives yet"
       ],
       "cons": [
-        "Muted GMP (+3.9%) \u2014 thin grey-market interest"
+        "Muted GMP (+3.5%) \u2014 thin grey-market interest"
       ]
     },
     {

@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12 01:28 IST",
+  "lastUpdated": "2026-12-12 09:04 IST",
   "capitalPerRecoInr": 25000,
   "source": "Algorithmic recommendations logged by brAInvest \u00b7 marked-to-market with Yahoo Finance closes",
   "recommendations": [
@@ -11,7 +11,7 @@
       "recoDate": "2026-01-08",
       "entryPrice": 162.4,
       "qty": 13,
-      "ltp": 267.56,
+      "ltp": 268.85,
       "prevClose": 271.98,
       "status": "OPEN",
       "exitPrice": null,
@@ -56,7 +56,7 @@
       "recoDate": "2026-03-03",
       "entryPrice": 311.5,
       "qty": 6,
-      "ltp": 349.85,
+      "ltp": 349.17,
       "prevClose": 347.87,
       "status": "OPEN",
       "exitPrice": null,
@@ -131,7 +131,7 @@
       "recoDate": "2026-06-24",
       "entryPrice": 292.8,
       "qty": 8,
-      "ltp": 349.39,
+      "ltp": 350.8,
       "prevClose": 322.66,
       "status": "OPEN",
       "exitPrice": null,
