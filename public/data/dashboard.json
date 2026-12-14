@@ -1,20 +1,20 @@
 {
-  "lastUpdated": "2026-12-12 09:04 IST",
+  "lastUpdated": "2026-12-15 01:23 IST",
   "signals": [
     {
       "name": "GIFT Nifty",
       "value": 25921.8,
       "changePct": 0.79,
       "signal": "BUY",
-      "slot": "close",
+      "slot": "open",
       "source": "NSE IX (proxy: Nifty 50, Yahoo Finance)"
     },
     {
       "name": "Nasdaq Composite",
-      "value": 23588.0,
-      "changePct": 1.09,
-      "signal": "BUY",
-      "slot": "close",
+      "value": 23515.7,
+      "changePct": -0.31,
+      "signal": "HOLD",
+      "slot": "open",
       "source": "Yahoo Finance"
     },
     {
@@ -22,15 +22,15 @@
       "value": 22227.4,
       "changePct": -0.88,
       "signal": "SELL",
-      "slot": "close",
+      "slot": "open",
       "source": "Yahoo Finance"
     },
     {
       "name": "S&P 500",
-      "value": 7066.2,
-      "changePct": 0.28,
-      "signal": "HOLD",
-      "slot": "close",
+      "value": 7029.4,
+      "changePct": -0.52,
+      "signal": "SELL",
+      "slot": "open",
       "source": "Yahoo Finance"
     }
   ],
@@ -47,7 +47,7 @@
     },
     {
       "month": "Mar",
-      "actualPct": 8.02
+      "actualPct": 10.82
     },
     {
       "month": "Apr",

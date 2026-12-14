@@ -1,52 +1,6 @@
 {
-  "lastUpdated": "2026-12-12 09:04 IST",
+  "lastUpdated": "2026-12-15 01:23 IST",
   "ipos": [
-    {
-      "company": "Social Worth Technologies Limited",
-      "symbol": "FIBE",
-      "priceBand": "Rs.170 to Rs.179",
-      "issueSizeCr": 1011.8,
-      "qibSubscription": null,
-      "openDate": "10-Dec-2026",
-      "closeDate": "14-Dec-2026",
-      "status": "current",
-      "source": "NSE",
-      "gmpPct": 2.23,
-      "gmpRs": 4.0,
-      "board": "Mainboard",
-      "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
-      "moat": null,
-      "verdict": null,
-      "pros": [
-        "No standout quantitative positives yet"
-      ],
-      "cons": [
-        "Muted GMP (+2.2%) \u2014 thin grey-market interest"
-      ]
-    },
-    {
-      "company": "Lalbaba Engineering Limited",
-      "symbol": "LALBABA",
-      "priceBand": "Rs.400 to Rs.422",
-      "issueSizeCr": 714.1,
-      "qibSubscription": null,
-      "openDate": "10-Dec-2026",
-      "closeDate": "14-Dec-2026",
-      "status": "current",
-      "source": "NSE",
-      "gmpPct": 18.96,
-      "gmpRs": 80.0,
-      "board": "Mainboard",
-      "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
-      "moat": null,
-      "verdict": null,
-      "pros": [
-        "Strong grey-market sentiment: GMP \u20b980 (+19.0% est. listing)"
-      ],
-      "cons": [
-        "No quantitative red flags in tracked parameters"
-      ]
-    },
     {
       "company": "Atomberg Technologies Limited",
       "symbol": "ATOMBERG",
@@ -57,14 +11,14 @@
       "closeDate": "15-Dec-2026",
       "status": "current",
       "source": "NSE",
-      "gmpPct": 39.37,
-      "gmpRs": 50.0,
+      "gmpPct": 48.82,
+      "gmpRs": 62.0,
       "board": "Mainboard",
       "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
       "moat": null,
       "verdict": null,
       "pros": [
-        "Strong grey-market sentiment: GMP \u20b950 (+39.4% est. listing)"
+        "Strong grey-market sentiment: GMP \u20b962 (+48.8% est. listing)"
       ],
       "cons": [
         "No quantitative red flags in tracked parameters"
@@ -80,8 +34,8 @@
       "closeDate": "15-Dec-2026",
       "status": "current",
       "source": "NSE",
-      "gmpPct": 3.46,
-      "gmpRs": 0.45,
+      "gmpPct": 3.85,
+      "gmpRs": 0.5,
       "board": "Mainboard",
       "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
       "moat": null,
@@ -90,17 +44,63 @@
         "No standout quantitative positives yet"
       ],
       "cons": [
-        "Muted GMP (+3.5%) \u2014 thin grey-market interest"
+        "Muted GMP (+3.9%) \u2014 thin grey-market interest"
       ]
     },
     {
       "company": "Alps Digital Devices Limited",
       "symbol": "ADD",
       "priceBand": "Rs.112 to Rs.118",
-      "issueSizeCr": 56.8,
+      "issueSizeCr": 40.7,
       "qibSubscription": null,
       "openDate": "15-Dec-2026",
       "closeDate": "17-Dec-2026",
+      "status": "current",
+      "source": "NSE",
+      "gmpPct": 0.0,
+      "gmpRs": 0.0,
+      "board": null,
+      "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
+      "moat": null,
+      "verdict": null,
+      "pros": [
+        "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
+      ],
+      "cons": [
+        "Muted GMP (+0.0%) \u2014 thin grey-market interest"
+      ]
+    },
+    {
+      "company": "Dasra Healthcare Limited",
+      "symbol": "DASRA",
+      "priceBand": "Rs.184 to Rs.194",
+      "issueSizeCr": 72.8,
+      "qibSubscription": null,
+      "openDate": "15-Dec-2026",
+      "closeDate": "17-Dec-2026",
+      "status": "current",
+      "source": "NSE",
+      "gmpPct": 0.0,
+      "gmpRs": 0.0,
+      "board": null,
+      "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
+      "moat": null,
+      "verdict": null,
+      "pros": [
+        "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
+      ],
+      "cons": [
+        "Muted GMP (+0.0%) \u2014 thin grey-market interest"
+      ]
+    },
+    {
+      "company": "Sillverton Industries Limited",
+      "symbol": "SILLVERTON",
+      "priceBand": "Rs.68 to Rs.72",
+      "issueSizeCr": 440.0,
+      "qibSubscription": null,
+      "openDate": "16-Dec-2026",
+      "closeDate": "18-Dec-2026",
       "status": "upcoming",
       "source": "NSE",
       "gmpPct": null,
@@ -116,13 +116,13 @@
       ]
     },
     {
-      "company": "Dasra Healthcare Limited",
-      "symbol": "DASRA",
-      "priceBand": "Rs.184 to Rs.194",
-      "issueSizeCr": 72.8,
+      "company": "Svatantra Microfin Limited",
+      "symbol": "SVATANTRA",
+      "priceBand": "Rs.104 to Rs.110",
+      "issueSizeCr": 2238.4,
       "qibSubscription": null,
-      "openDate": "15-Dec-2026",
-      "closeDate": "17-Dec-2026",
+      "openDate": "16-Dec-2026",
+      "closeDate": "18-Dec-2026",
       "status": "upcoming",
       "source": "NSE",
       "gmpPct": null,
@@ -131,7 +131,7 @@
       "verdict": null,
       "gmpSource": null,
       "pros": [
-        "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
+        "No standout quantitative positives yet"
       ],
       "cons": [
         "No quantitative red flags in tracked parameters"
