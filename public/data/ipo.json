@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15 01:23 IST",
+  "lastUpdated": "2026-12-15 13:21 IST",
   "ipos": [
     {
       "company": "Atomberg Technologies Limited",
@@ -11,14 +11,14 @@
       "closeDate": "15-Dec-2026",
       "status": "current",
       "source": "NSE",
-      "gmpPct": 48.82,
-      "gmpRs": 62.0,
+      "gmpPct": 40.94,
+      "gmpRs": 52.0,
       "board": "Mainboard",
       "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
       "moat": null,
       "verdict": null,
       "pros": [
-        "Strong grey-market sentiment: GMP \u20b962 (+48.8% est. listing)"
+        "Strong grey-market sentiment: GMP \u20b952 (+40.9% est. listing)"
       ],
       "cons": [
         "No quantitative red flags in tracked parameters"
@@ -34,8 +34,8 @@
       "closeDate": "15-Dec-2026",
       "status": "current",
       "source": "NSE",
-      "gmpPct": 3.85,
-      "gmpRs": 0.5,
+      "gmpPct": 2.31,
+      "gmpRs": 0.3,
       "board": "Mainboard",
       "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
       "moat": null,
@@ -44,7 +44,7 @@
         "No standout quantitative positives yet"
       ],
       "cons": [
-        "Muted GMP (+3.9%) \u2014 thin grey-market interest"
+        "Muted GMP (+2.3%) \u2014 thin grey-market interest"
       ]
     },
     {
@@ -80,17 +80,18 @@
       "closeDate": "17-Dec-2026",
       "status": "current",
       "source": "NSE",
-      "gmpPct": 0.0,
-      "gmpRs": 0.0,
+      "gmpPct": 12.89,
+      "gmpRs": 25.0,
       "board": null,
       "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
       "moat": null,
       "verdict": null,
       "pros": [
+        "Positive GMP: \u20b925 (+12.9% est. listing)",
         "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
       ],
       "cons": [
-        "Muted GMP (+0.0%) \u2014 thin grey-market interest"
+        "No quantitative red flags in tracked parameters"
       ]
     },
     {
@@ -123,6 +124,28 @@
       "qibSubscription": null,
       "openDate": "16-Dec-2026",
       "closeDate": "18-Dec-2026",
+      "status": "upcoming",
+      "source": "NSE",
+      "gmpPct": null,
+      "gmpRs": null,
+      "moat": null,
+      "verdict": null,
+      "gmpSource": null,
+      "pros": [
+        "No standout quantitative positives yet"
+      ],
+      "cons": [
+        "No quantitative red flags in tracked parameters"
+      ]
+    },
+    {
+      "company": "Carlsberg India Limited",
+      "symbol": "CARLINDIA",
+      "priceBand": "Rs.404 to Rs.425",
+      "issueSizeCr": 3672.8,
+      "qibSubscription": null,
+      "openDate": "17-Dec-2026",
+      "closeDate": "21-Dec-2026",
       "status": "upcoming",
       "source": "NSE",
       "gmpPct": null,
