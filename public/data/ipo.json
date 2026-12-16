@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16 10:18 IST",
+  "lastUpdated": "2026-12-16 20:14 IST",
   "ipos": [
     {
       "company": "Alps Digital Devices Limited",
@@ -99,23 +99,22 @@
       "company": "APPL Containers Limited",
       "symbol": "APPLCONTNR",
       "priceBand": "Rs.774 to Rs.819",
-      "issueSizeCr": 306.7,
+      "issueSizeCr": 214.7,
       "qibSubscription": null,
       "openDate": "17-Dec-2026",
       "closeDate": "21-Dec-2026",
       "status": "upcoming",
       "source": "NSE",
-      "gmpPct": 2.93,
-      "gmpRs": 24.0,
-      "board": "Mainboard",
-      "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
+      "gmpPct": null,
+      "gmpRs": null,
       "moat": null,
       "verdict": null,
+      "gmpSource": null,
       "pros": [
         "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
       ],
       "cons": [
-        "Muted GMP (+2.9%) \u2014 thin grey-market interest"
+        "No quantitative red flags in tracked parameters"
       ]
     },
     {
@@ -144,10 +143,99 @@
       "company": "Hotel Polo Towers Limited",
       "symbol": "HOTELPOLO",
       "priceBand": "Rs.255 to Rs.268",
-      "issueSizeCr": 430.7,
+      "issueSizeCr": 299.0,
       "qibSubscription": null,
       "openDate": "17-Dec-2026",
       "closeDate": "21-Dec-2026",
+      "status": "upcoming",
+      "source": "NSE",
+      "gmpPct": null,
+      "gmpRs": null,
+      "moat": null,
+      "verdict": null,
+      "gmpSource": null,
+      "pros": [
+        "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
+      ],
+      "cons": [
+        "No quantitative red flags in tracked parameters"
+      ]
+    },
+    {
+      "company": "Ujin Pharma Limited",
+      "symbol": "UJINPHARMA",
+      "priceBand": "Rs.145 to Rs.153",
+      "issueSizeCr": 205.1,
+      "qibSubscription": null,
+      "openDate": "17-Dec-2026",
+      "closeDate": "21-Dec-2026",
+      "status": "upcoming",
+      "source": "NSE",
+      "gmpPct": null,
+      "gmpRs": null,
+      "moat": null,
+      "verdict": null,
+      "gmpSource": null,
+      "pros": [
+        "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
+      ],
+      "cons": [
+        "No quantitative red flags in tracked parameters"
+      ]
+    },
+    {
+      "company": "Harit Industries Limited",
+      "symbol": "HARITIND",
+      "priceBand": "Rs.114 to Rs.120",
+      "issueSizeCr": 73.7,
+      "qibSubscription": null,
+      "openDate": "17-Dec-2026",
+      "closeDate": "21-Dec-2026",
+      "status": "upcoming",
+      "source": "NSE",
+      "gmpPct": null,
+      "gmpRs": null,
+      "moat": null,
+      "verdict": null,
+      "gmpSource": null,
+      "pros": [
+        "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
+      ],
+      "cons": [
+        "No quantitative red flags in tracked parameters"
+      ]
+    },
+    {
+      "company": "Anjali Labtech Limited",
+      "symbol": "ANJALILAB",
+      "priceBand": "Rs.512 to Rs.539",
+      "issueSizeCr": 1158.0,
+      "qibSubscription": null,
+      "openDate": "18-Dec-2026",
+      "closeDate": "22-Dec-2026",
+      "status": "upcoming",
+      "source": "NSE",
+      "gmpPct": 55.66,
+      "gmpRs": 300.0,
+      "board": "Mainboard",
+      "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
+      "moat": null,
+      "verdict": null,
+      "pros": [
+        "Strong grey-market sentiment: GMP \u20b9300 (+55.7% est. listing)"
+      ],
+      "cons": [
+        "No quantitative red flags in tracked parameters"
+      ]
+    },
+    {
+      "company": "NDR InvIT Trust",
+      "symbol": "NDRINVIT",
+      "priceBand": "Rs.144 to Rs.145",
+      "issueSizeCr": 755.2,
+      "qibSubscription": null,
+      "openDate": "18-Dec-2026",
+      "closeDate": "22-Dec-2026",
       "status": "upcoming",
       "source": "NSE",
       "gmpPct": 0.0,
@@ -157,33 +245,10 @@
       "moat": null,
       "verdict": null,
       "pros": [
-        "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
+        "No standout quantitative positives yet"
       ],
       "cons": [
         "Muted GMP (+0.0%) \u2014 thin grey-market interest"
-      ]
-    },
-    {
-      "company": "Ujin Pharma Limited",
-      "symbol": "UJINPHARMA",
-      "priceBand": "Rs.145 to Rs.153",
-      "issueSizeCr": 293.0,
-      "qibSubscription": null,
-      "openDate": "17-Dec-2026",
-      "closeDate": "21-Dec-2026",
-      "status": "upcoming",
-      "source": "NSE",
-      "gmpPct": 3.27,
-      "gmpRs": 5.0,
-      "board": "Mainboard",
-      "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
-      "moat": null,
-      "verdict": null,
-      "pros": [
-        "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
-      ],
-      "cons": [
-        "Muted GMP (+3.3%) \u2014 thin grey-market interest"
       ]
     }
   ]
