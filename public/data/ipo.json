@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16 05:08 IST",
+  "lastUpdated": "2026-12-16 10:18 IST",
   "ipos": [
     {
       "company": "Alps Digital Devices Limited",
@@ -58,14 +58,14 @@
       "closeDate": "18-Dec-2026",
       "status": "current",
       "source": "NSE",
-      "gmpPct": 9.72,
-      "gmpRs": 7.0,
+      "gmpPct": 13.89,
+      "gmpRs": 10.0,
       "board": "Mainboard",
       "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
       "moat": null,
       "verdict": null,
       "pros": [
-        "Positive GMP: \u20b97 (+9.7% est. listing)",
+        "Positive GMP: \u20b910 (+13.9% est. listing)",
         "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
       ],
       "cons": [
@@ -82,8 +82,8 @@
       "closeDate": "18-Dec-2026",
       "status": "current",
       "source": "NSE",
-      "gmpPct": 4.55,
-      "gmpRs": 5.0,
+      "gmpPct": 1.82,
+      "gmpRs": 2.0,
       "board": "Mainboard",
       "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
       "moat": null,
@@ -92,7 +92,7 @@
         "No standout quantitative positives yet"
       ],
       "cons": [
-        "Muted GMP (+4.5%) \u2014 thin grey-market interest"
+        "Muted GMP (+1.8%) \u2014 thin grey-market interest"
       ]
     },
     {
