@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16 20:14 IST",
+  "lastUpdated": "2026-12-17 01:29 IST",
   "ipos": [
     {
       "company": "Alps Digital Devices Limited",
@@ -103,29 +103,30 @@
       "qibSubscription": null,
       "openDate": "17-Dec-2026",
       "closeDate": "21-Dec-2026",
-      "status": "upcoming",
+      "status": "current",
       "source": "NSE",
-      "gmpPct": null,
-      "gmpRs": null,
+      "gmpPct": 2.93,
+      "gmpRs": 24.0,
+      "board": "Mainboard",
+      "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
       "moat": null,
       "verdict": null,
-      "gmpSource": null,
       "pros": [
         "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
       ],
       "cons": [
-        "No quantitative red flags in tracked parameters"
+        "Muted GMP (+2.9%) \u2014 thin grey-market interest"
       ]
     },
     {
       "company": "Carlsberg India Limited",
       "symbol": "CARLINDIA",
       "priceBand": "Rs.404 to Rs.425",
-      "issueSizeCr": 3672.8,
+      "issueSizeCr": 2571.0,
       "qibSubscription": null,
       "openDate": "17-Dec-2026",
       "closeDate": "21-Dec-2026",
-      "status": "upcoming",
+      "status": "current",
       "source": "NSE",
       "gmpPct": null,
       "gmpRs": null,
@@ -147,18 +148,19 @@
       "qibSubscription": null,
       "openDate": "17-Dec-2026",
       "closeDate": "21-Dec-2026",
-      "status": "upcoming",
+      "status": "current",
       "source": "NSE",
-      "gmpPct": null,
-      "gmpRs": null,
+      "gmpPct": 0.0,
+      "gmpRs": 0.0,
+      "board": "Mainboard",
+      "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
       "moat": null,
       "verdict": null,
-      "gmpSource": null,
       "pros": [
         "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
       ],
       "cons": [
-        "No quantitative red flags in tracked parameters"
+        "Muted GMP (+0.0%) \u2014 thin grey-market interest"
       ]
     },
     {
@@ -169,18 +171,19 @@
       "qibSubscription": null,
       "openDate": "17-Dec-2026",
       "closeDate": "21-Dec-2026",
-      "status": "upcoming",
+      "status": "current",
       "source": "NSE",
-      "gmpPct": null,
-      "gmpRs": null,
+      "gmpPct": 3.27,
+      "gmpRs": 5.0,
+      "board": "Mainboard",
+      "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
       "moat": null,
       "verdict": null,
-      "gmpSource": null,
       "pros": [
         "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
       ],
       "cons": [
-        "No quantitative red flags in tracked parameters"
+        "Muted GMP (+3.3%) \u2014 thin grey-market interest"
       ]
     },
     {
@@ -191,18 +194,19 @@
       "qibSubscription": null,
       "openDate": "17-Dec-2026",
       "closeDate": "21-Dec-2026",
-      "status": "upcoming",
+      "status": "current",
       "source": "NSE",
-      "gmpPct": null,
-      "gmpRs": null,
+      "gmpPct": 0.0,
+      "gmpRs": 0.0,
+      "board": null,
+      "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
       "moat": null,
       "verdict": null,
-      "gmpSource": null,
       "pros": [
         "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
       ],
       "cons": [
-        "No quantitative red flags in tracked parameters"
+        "Muted GMP (+0.0%) \u2014 thin grey-market interest"
       ]
     },
     {
@@ -215,14 +219,13 @@
       "closeDate": "22-Dec-2026",
       "status": "upcoming",
       "source": "NSE",
-      "gmpPct": 55.66,
-      "gmpRs": 300.0,
-      "board": "Mainboard",
-      "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
+      "gmpPct": null,
+      "gmpRs": null,
       "moat": null,
       "verdict": null,
+      "gmpSource": null,
       "pros": [
-        "Strong grey-market sentiment: GMP \u20b9300 (+55.7% est. listing)"
+        "No standout quantitative positives yet"
       ],
       "cons": [
         "No quantitative red flags in tracked parameters"
@@ -238,17 +241,16 @@
       "closeDate": "22-Dec-2026",
       "status": "upcoming",
       "source": "NSE",
-      "gmpPct": 0.0,
-      "gmpRs": 0.0,
-      "board": "Mainboard",
-      "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
+      "gmpPct": null,
+      "gmpRs": null,
       "moat": null,
       "verdict": null,
+      "gmpSource": null,
       "pros": [
         "No standout quantitative positives yet"
       ],
       "cons": [
-        "Muted GMP (+0.0%) \u2014 thin grey-market interest"
+        "No quantitative red flags in tracked parameters"
       ]
     }
   ]
