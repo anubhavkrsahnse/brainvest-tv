@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17 01:29 IST",
+  "lastUpdated": "2026-12-17 15:49 IST",
   "ipos": [
     {
       "company": "Alps Digital Devices Limited",
@@ -11,8 +11,8 @@
       "closeDate": "17-Dec-2026",
       "status": "current",
       "source": "NSE",
-      "gmpPct": 0.0,
-      "gmpRs": 0.0,
+      "gmpPct": null,
+      "gmpRs": 118.0,
       "board": null,
       "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
       "moat": null,
@@ -21,7 +21,7 @@
         "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
       ],
       "cons": [
-        "Muted GMP (+0.0%) \u2014 thin grey-market interest"
+        "No quantitative red flags in tracked parameters"
       ]
     },
     {
@@ -34,14 +34,13 @@
       "closeDate": "17-Dec-2026",
       "status": "current",
       "source": "NSE",
-      "gmpPct": 12.89,
-      "gmpRs": 25.0,
+      "gmpPct": null,
+      "gmpRs": 194.0,
       "board": null,
       "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
       "moat": null,
       "verdict": null,
       "pros": [
-        "Positive GMP: \u20b925 (+12.9% est. listing)",
         "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
       ],
       "cons": [
@@ -58,14 +57,13 @@
       "closeDate": "18-Dec-2026",
       "status": "current",
       "source": "NSE",
-      "gmpPct": 13.89,
-      "gmpRs": 10.0,
+      "gmpPct": null,
+      "gmpRs": 72.0,
       "board": "Mainboard",
       "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
       "moat": null,
       "verdict": null,
       "pros": [
-        "Positive GMP: \u20b910 (+13.9% est. listing)",
         "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
       ],
       "cons": [
@@ -82,8 +80,8 @@
       "closeDate": "18-Dec-2026",
       "status": "current",
       "source": "NSE",
-      "gmpPct": 1.82,
-      "gmpRs": 2.0,
+      "gmpPct": null,
+      "gmpRs": 110.0,
       "board": "Mainboard",
       "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
       "moat": null,
@@ -92,7 +90,7 @@
         "No standout quantitative positives yet"
       ],
       "cons": [
-        "Muted GMP (+1.8%) \u2014 thin grey-market interest"
+        "No quantitative red flags in tracked parameters"
       ]
     },
     {
@@ -105,8 +103,8 @@
       "closeDate": "21-Dec-2026",
       "status": "current",
       "source": "NSE",
-      "gmpPct": 2.93,
-      "gmpRs": 24.0,
+      "gmpPct": null,
+      "gmpRs": 819.0,
       "board": "Mainboard",
       "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
       "moat": null,
@@ -115,7 +113,7 @@
         "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
       ],
       "cons": [
-        "Muted GMP (+2.9%) \u2014 thin grey-market interest"
+        "No quantitative red flags in tracked parameters"
       ]
     },
     {
@@ -150,8 +148,8 @@
       "closeDate": "21-Dec-2026",
       "status": "current",
       "source": "NSE",
-      "gmpPct": 0.0,
-      "gmpRs": 0.0,
+      "gmpPct": null,
+      "gmpRs": 268.0,
       "board": "Mainboard",
       "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
       "moat": null,
@@ -160,7 +158,7 @@
         "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
       ],
       "cons": [
-        "Muted GMP (+0.0%) \u2014 thin grey-market interest"
+        "No quantitative red flags in tracked parameters"
       ]
     },
     {
@@ -173,8 +171,8 @@
       "closeDate": "21-Dec-2026",
       "status": "current",
       "source": "NSE",
-      "gmpPct": 3.27,
-      "gmpRs": 5.0,
+      "gmpPct": null,
+      "gmpRs": 153.0,
       "board": "Mainboard",
       "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
       "moat": null,
@@ -183,7 +181,7 @@
         "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
       ],
       "cons": [
-        "Muted GMP (+3.3%) \u2014 thin grey-market interest"
+        "No quantitative red flags in tracked parameters"
       ]
     },
     {
@@ -196,8 +194,8 @@
       "closeDate": "21-Dec-2026",
       "status": "current",
       "source": "NSE",
-      "gmpPct": 0.0,
-      "gmpRs": 0.0,
+      "gmpPct": null,
+      "gmpRs": 120.0,
       "board": null,
       "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
       "moat": null,
@@ -206,7 +204,7 @@
         "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
       ],
       "cons": [
-        "Muted GMP (+0.0%) \u2014 thin grey-market interest"
+        "No quantitative red flags in tracked parameters"
       ]
     },
     {
