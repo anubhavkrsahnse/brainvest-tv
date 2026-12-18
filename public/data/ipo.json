@@ -1,52 +1,6 @@
 {
-  "lastUpdated": "2026-12-17 22:16 IST",
+  "lastUpdated": "2026-12-18 15:27 IST",
   "ipos": [
-    {
-      "company": "Alps Digital Devices Limited",
-      "symbol": "ADD",
-      "priceBand": "Rs.112 to Rs.118",
-      "issueSizeCr": 40.7,
-      "qibSubscription": null,
-      "openDate": "15-Dec-2026",
-      "closeDate": "17-Dec-2026",
-      "status": "current",
-      "source": "NSE",
-      "gmpPct": null,
-      "gmpRs": 118.0,
-      "board": null,
-      "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
-      "moat": null,
-      "verdict": null,
-      "pros": [
-        "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
-      ],
-      "cons": [
-        "No quantitative red flags in tracked parameters"
-      ]
-    },
-    {
-      "company": "Dasra Healthcare Limited",
-      "symbol": "DASRA",
-      "priceBand": "Rs.184 to Rs.194",
-      "issueSizeCr": 72.8,
-      "qibSubscription": null,
-      "openDate": "15-Dec-2026",
-      "closeDate": "17-Dec-2026",
-      "status": "current",
-      "source": "NSE",
-      "gmpPct": null,
-      "gmpRs": 194.0,
-      "board": null,
-      "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
-      "moat": null,
-      "verdict": null,
-      "pros": [
-        "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
-      ],
-      "cons": [
-        "No quantitative red flags in tracked parameters"
-      ]
-    },
     {
       "company": "Sillverton Industries Limited",
       "symbol": "SILLVERTON",
@@ -215,13 +169,14 @@
       "qibSubscription": null,
       "openDate": "18-Dec-2026",
       "closeDate": "22-Dec-2026",
-      "status": "upcoming",
+      "status": "current",
       "source": "NSE",
       "gmpPct": null,
-      "gmpRs": null,
+      "gmpRs": 539.0,
+      "board": "Mainboard",
+      "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
       "moat": null,
       "verdict": null,
-      "gmpSource": null,
       "pros": [
         "No standout quantitative positives yet"
       ],
@@ -237,6 +192,29 @@
       "qibSubscription": null,
       "openDate": "18-Dec-2026",
       "closeDate": "22-Dec-2026",
+      "status": "current",
+      "source": "NSE",
+      "gmpPct": null,
+      "gmpRs": 145.0,
+      "board": "Mainboard",
+      "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
+      "moat": null,
+      "verdict": null,
+      "pros": [
+        "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
+      ],
+      "cons": [
+        "No quantitative red flags in tracked parameters"
+      ]
+    },
+    {
+      "company": "Eco Fuel Systems (India) Limited",
+      "symbol": "ECOFUEL",
+      "priceBand": "Rs.102 to Rs.108",
+      "issueSizeCr": 64.8,
+      "qibSubscription": null,
+      "openDate": "21-Dec-2026",
+      "closeDate": "23-Dec-2026",
       "status": "upcoming",
       "source": "NSE",
       "gmpPct": null,
@@ -244,6 +222,29 @@
       "moat": null,
       "verdict": null,
       "gmpSource": null,
+      "pros": [
+        "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
+      ],
+      "cons": [
+        "No quantitative red flags in tracked parameters"
+      ]
+    },
+    {
+      "company": "Supreet Chemicals Limited",
+      "symbol": "SUPREET",
+      "priceBand": "Rs.134 to Rs.142",
+      "issueSizeCr": 423.9,
+      "qibSubscription": null,
+      "openDate": "22-Dec-2026",
+      "closeDate": "24-Dec-2026",
+      "status": "upcoming",
+      "source": "NSE",
+      "gmpPct": null,
+      "gmpRs": 142.0,
+      "board": "Mainboard",
+      "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
+      "moat": null,
+      "verdict": null,
       "pros": [
         "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
       ],
