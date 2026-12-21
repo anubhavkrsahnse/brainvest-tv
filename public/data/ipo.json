@@ -1,52 +1,6 @@
 {
-  "lastUpdated": "2026-12-18 21:56 IST",
+  "lastUpdated": "2026-12-21 16:31 IST",
   "ipos": [
-    {
-      "company": "Sillverton Industries Limited",
-      "symbol": "SILLVERTON",
-      "priceBand": "Rs.68 to Rs.72",
-      "issueSizeCr": 305.0,
-      "qibSubscription": null,
-      "openDate": "16-Dec-2026",
-      "closeDate": "18-Dec-2026",
-      "status": "current",
-      "source": "NSE",
-      "gmpPct": null,
-      "gmpRs": 72.0,
-      "board": "Mainboard",
-      "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
-      "moat": null,
-      "verdict": null,
-      "pros": [
-        "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
-      ],
-      "cons": [
-        "No quantitative red flags in tracked parameters"
-      ]
-    },
-    {
-      "company": "Svatantra Microfin Limited",
-      "symbol": "SVATANTRA",
-      "priceBand": "Rs.104 to Rs.110",
-      "issueSizeCr": 1571.1,
-      "qibSubscription": null,
-      "openDate": "16-Dec-2026",
-      "closeDate": "18-Dec-2026",
-      "status": "current",
-      "source": "NSE",
-      "gmpPct": null,
-      "gmpRs": 110.0,
-      "board": "Mainboard",
-      "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
-      "moat": null,
-      "verdict": null,
-      "pros": [
-        "No standout quantitative positives yet"
-      ],
-      "cons": [
-        "No quantitative red flags in tracked parameters"
-      ]
-    },
     {
       "company": "APPL Containers Limited",
       "symbol": "APPLCONTNR",
@@ -215,7 +169,7 @@
       "qibSubscription": null,
       "openDate": "21-Dec-2026",
       "closeDate": "23-Dec-2026",
-      "status": "upcoming",
+      "status": "current",
       "source": "NSE",
       "gmpPct": null,
       "gmpRs": null,
