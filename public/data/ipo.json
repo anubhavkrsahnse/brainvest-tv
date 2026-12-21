@@ -1,120 +1,6 @@
 {
-  "lastUpdated": "2026-12-21 16:31 IST",
+  "lastUpdated": "2026-12-22 01:23 IST",
   "ipos": [
-    {
-      "company": "APPL Containers Limited",
-      "symbol": "APPLCONTNR",
-      "priceBand": "Rs.774 to Rs.819",
-      "issueSizeCr": 214.7,
-      "qibSubscription": null,
-      "openDate": "17-Dec-2026",
-      "closeDate": "21-Dec-2026",
-      "status": "current",
-      "source": "NSE",
-      "gmpPct": null,
-      "gmpRs": 819.0,
-      "board": "Mainboard",
-      "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
-      "moat": null,
-      "verdict": null,
-      "pros": [
-        "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
-      ],
-      "cons": [
-        "No quantitative red flags in tracked parameters"
-      ]
-    },
-    {
-      "company": "Carlsberg India Limited",
-      "symbol": "CARLINDIA",
-      "priceBand": "Rs.404 to Rs.425",
-      "issueSizeCr": 2571.0,
-      "qibSubscription": null,
-      "openDate": "17-Dec-2026",
-      "closeDate": "21-Dec-2026",
-      "status": "current",
-      "source": "NSE",
-      "gmpPct": null,
-      "gmpRs": null,
-      "moat": null,
-      "verdict": null,
-      "gmpSource": null,
-      "pros": [
-        "No standout quantitative positives yet"
-      ],
-      "cons": [
-        "No quantitative red flags in tracked parameters"
-      ]
-    },
-    {
-      "company": "Hotel Polo Towers Limited",
-      "symbol": "HOTELPOLO",
-      "priceBand": "Rs.255 to Rs.268",
-      "issueSizeCr": 299.0,
-      "qibSubscription": null,
-      "openDate": "17-Dec-2026",
-      "closeDate": "21-Dec-2026",
-      "status": "current",
-      "source": "NSE",
-      "gmpPct": null,
-      "gmpRs": 268.0,
-      "board": "Mainboard",
-      "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
-      "moat": null,
-      "verdict": null,
-      "pros": [
-        "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
-      ],
-      "cons": [
-        "No quantitative red flags in tracked parameters"
-      ]
-    },
-    {
-      "company": "Ujin Pharma Limited",
-      "symbol": "UJINPHARMA",
-      "priceBand": "Rs.145 to Rs.153",
-      "issueSizeCr": 205.1,
-      "qibSubscription": null,
-      "openDate": "17-Dec-2026",
-      "closeDate": "21-Dec-2026",
-      "status": "current",
-      "source": "NSE",
-      "gmpPct": null,
-      "gmpRs": 153.0,
-      "board": "Mainboard",
-      "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
-      "moat": null,
-      "verdict": null,
-      "pros": [
-        "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
-      ],
-      "cons": [
-        "No quantitative red flags in tracked parameters"
-      ]
-    },
-    {
-      "company": "Harit Industries Limited",
-      "symbol": "HARITIND",
-      "priceBand": "Rs.114 to Rs.120",
-      "issueSizeCr": 73.7,
-      "qibSubscription": null,
-      "openDate": "17-Dec-2026",
-      "closeDate": "21-Dec-2026",
-      "status": "current",
-      "source": "NSE",
-      "gmpPct": null,
-      "gmpRs": 120.0,
-      "board": null,
-      "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
-      "moat": null,
-      "verdict": null,
-      "pros": [
-        "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
-      ],
-      "cons": [
-        "No quantitative red flags in tracked parameters"
-      ]
-    },
     {
       "company": "Anjali Labtech Limited",
       "symbol": "ANJALILAB",
@@ -126,11 +12,10 @@
       "status": "current",
       "source": "NSE",
       "gmpPct": null,
-      "gmpRs": 539.0,
-      "board": "Mainboard",
-      "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
+      "gmpRs": null,
       "moat": null,
       "verdict": null,
+      "gmpSource": null,
       "pros": [
         "No standout quantitative positives yet"
       ],
@@ -149,11 +34,10 @@
       "status": "current",
       "source": "NSE",
       "gmpPct": null,
-      "gmpRs": 145.0,
-      "board": "Mainboard",
-      "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
+      "gmpRs": null,
       "moat": null,
       "verdict": null,
+      "gmpSource": null,
       "pros": [
         "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
       ],
@@ -187,18 +71,17 @@
       "company": "Krishna Buildspace Limited",
       "symbol": "KBUILD",
       "priceBand": "Rs.129 to Rs.136",
-      "issueSizeCr": 134.6,
+      "issueSizeCr": 94.2,
       "qibSubscription": null,
       "openDate": "22-Dec-2026",
       "closeDate": "24-Dec-2026",
-      "status": "upcoming",
+      "status": "current",
       "source": "NSE",
       "gmpPct": null,
-      "gmpRs": 136.0,
-      "board": "Mainboard",
-      "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
+      "gmpRs": null,
       "moat": null,
       "verdict": null,
+      "gmpSource": null,
       "pros": [
         "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
       ],
@@ -210,18 +93,17 @@
       "company": "Sagar Defence Engineering Limited",
       "symbol": "SDE",
       "priceBand": "Rs.93 to Rs.98",
-      "issueSizeCr": 3593.1,
+      "issueSizeCr": 2003.7,
       "qibSubscription": null,
       "openDate": "22-Dec-2026",
       "closeDate": "24-Dec-2026",
-      "status": "upcoming",
+      "status": "current",
       "source": "NSE",
       "gmpPct": null,
-      "gmpRs": 98.0,
-      "board": "Mainboard",
-      "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
+      "gmpRs": null,
       "moat": null,
       "verdict": null,
+      "gmpSource": null,
       "pros": [
         "No standout quantitative positives yet"
       ],
@@ -233,18 +115,17 @@
       "company": "Supreet Chemicals Limited",
       "symbol": "SUPREET",
       "priceBand": "Rs.134 to Rs.142",
-      "issueSizeCr": 423.9,
+      "issueSizeCr": 296.7,
       "qibSubscription": null,
       "openDate": "22-Dec-2026",
       "closeDate": "24-Dec-2026",
-      "status": "upcoming",
+      "status": "current",
       "source": "NSE",
       "gmpPct": null,
-      "gmpRs": 142.0,
-      "board": "Mainboard",
-      "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
+      "gmpRs": null,
       "moat": null,
       "verdict": null,
+      "gmpSource": null,
       "pros": [
         "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
       ],
