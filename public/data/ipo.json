@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22 16:08 IST",
+  "lastUpdated": "2026-12-22 23:08 IST",
   "ipos": [
     {
       "company": "Anjali Labtech Limited",
@@ -138,6 +138,28 @@
       "symbol": "TRANSLINE",
       "priceBand": "Rs.252 to Rs.265",
       "issueSizeCr": 429.1,
+      "qibSubscription": null,
+      "openDate": "28-Dec-2026",
+      "closeDate": "30-Dec-2026",
+      "status": "upcoming",
+      "source": "NSE",
+      "gmpPct": null,
+      "gmpRs": null,
+      "moat": null,
+      "verdict": null,
+      "gmpSource": null,
+      "pros": [
+        "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
+      ],
+      "cons": [
+        "No quantitative red flags in tracked parameters"
+      ]
+    },
+    {
+      "company": "Conceptia Technologies Limited",
+      "symbol": "CONCEPTIA",
+      "priceBand": "Rs.77 to Rs.81",
+      "issueSizeCr": 21.1,
       "qibSubscription": null,
       "openDate": "28-Dec-2026",
       "closeDate": "30-Dec-2026",
