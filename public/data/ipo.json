@@ -1,50 +1,6 @@
 {
-  "lastUpdated": "2026-12-22 23:08 IST",
+  "lastUpdated": "2026-12-23 16:10 IST",
   "ipos": [
-    {
-      "company": "Anjali Labtech Limited",
-      "symbol": "ANJALILAB",
-      "priceBand": "Rs.512 to Rs.539",
-      "issueSizeCr": 810.6,
-      "qibSubscription": null,
-      "openDate": "18-Dec-2026",
-      "closeDate": "22-Dec-2026",
-      "status": "current",
-      "source": "NSE",
-      "gmpPct": null,
-      "gmpRs": null,
-      "moat": null,
-      "verdict": null,
-      "gmpSource": null,
-      "pros": [
-        "No standout quantitative positives yet"
-      ],
-      "cons": [
-        "No quantitative red flags in tracked parameters"
-      ]
-    },
-    {
-      "company": "NDR InvIT Trust",
-      "symbol": "NDRINVIT",
-      "priceBand": "Rs.144 to Rs.145",
-      "issueSizeCr": 415.4,
-      "qibSubscription": null,
-      "openDate": "18-Dec-2026",
-      "closeDate": "22-Dec-2026",
-      "status": "current",
-      "source": "NSE",
-      "gmpPct": null,
-      "gmpRs": null,
-      "moat": null,
-      "verdict": null,
-      "gmpSource": null,
-      "pros": [
-        "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
-      ],
-      "cons": [
-        "No quantitative red flags in tracked parameters"
-      ]
-    },
     {
       "company": "Eco Fuel Systems (India) Limited",
       "symbol": "ECOFUEL",
@@ -120,6 +76,28 @@
       "openDate": "22-Dec-2026",
       "closeDate": "24-Dec-2026",
       "status": "current",
+      "source": "NSE",
+      "gmpPct": null,
+      "gmpRs": null,
+      "moat": null,
+      "verdict": null,
+      "gmpSource": null,
+      "pros": [
+        "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
+      ],
+      "cons": [
+        "No quantitative red flags in tracked parameters"
+      ]
+    },
+    {
+      "company": "Shriram Food Industry Limited",
+      "symbol": "SFIL",
+      "priceBand": "Rs.52 to Rs.57",
+      "issueSizeCr": 150.5,
+      "qibSubscription": null,
+      "openDate": "28-Dec-2026",
+      "closeDate": "30-Dec-2026",
+      "status": "upcoming",
       "source": "NSE",
       "gmpPct": null,
       "gmpRs": null,
