@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25 22:48 IST",
+  "lastUpdated": "2026-12-28 17:39 IST",
   "ipos": [
     {
       "company": "Oswal Cables Limited",
@@ -9,13 +9,14 @@
       "qibSubscription": null,
       "openDate": "28-Dec-2026",
       "closeDate": "30-Dec-2026",
-      "status": "upcoming",
+      "status": "current",
       "source": "NSE",
       "gmpPct": null,
       "gmpRs": null,
+      "board": "Mainboard",
+      "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
       "moat": null,
       "verdict": null,
-      "gmpSource": null,
       "pros": [
         "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
       ],
@@ -31,13 +32,14 @@
       "qibSubscription": null,
       "openDate": "28-Dec-2026",
       "closeDate": "30-Dec-2026",
-      "status": "upcoming",
+      "status": "current",
       "source": "NSE",
       "gmpPct": null,
       "gmpRs": null,
+      "board": "Mainboard",
+      "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
       "moat": null,
       "verdict": null,
-      "gmpSource": null,
       "pros": [
         "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
       ],
@@ -53,13 +55,14 @@
       "qibSubscription": null,
       "openDate": "28-Dec-2026",
       "closeDate": "30-Dec-2026",
-      "status": "upcoming",
+      "status": "current",
       "source": "NSE",
       "gmpPct": null,
       "gmpRs": null,
+      "board": "Mainboard",
+      "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
       "moat": null,
       "verdict": null,
-      "gmpSource": null,
       "pros": [
         "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
       ],
@@ -75,13 +78,14 @@
       "qibSubscription": null,
       "openDate": "28-Dec-2026",
       "closeDate": "30-Dec-2026",
-      "status": "upcoming",
+      "status": "current",
       "source": "NSE",
       "gmpPct": null,
       "gmpRs": null,
+      "board": null,
+      "gmpSource": "IPO Watch (unofficial grey market, indicative only)",
       "moat": null,
       "verdict": null,
-      "gmpSource": null,
       "pros": [
         "Small float (<\u20b9500 Cr) \u2014 scarcity can support listing"
       ],
