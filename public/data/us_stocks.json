@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01 17:10 IST",
+  "lastUpdated": "2027-01-01 23:53 IST",
   "stocks": [
     {
       "symbol": "AAPL",
@@ -8,7 +8,7 @@
       "marketCap": 4902140510208,
       "high52wProximityPct": 93.5,
       "rsi14": 44.1,
-      "avgDailyVolume": 43382377,
+      "avgDailyVolume": 43223215,
       "buyLevel": 334.09,
       "bidLevel": 320.46,
       "sellLevel": 357.22,
@@ -22,7 +22,7 @@
       "marketCap": 3396072898560,
       "high52wProximityPct": 81.9,
       "rsi14": 45.2,
-      "avgDailyVolume": 25336453,
+      "avgDailyVolume": 25254574,
       "buyLevel": 443.24,
       "bidLevel": 434.44,
       "sellLevel": 552.49,
@@ -64,7 +64,7 @@
       "marketCap": 2919763279872,
       "high52wProximityPct": 94.0,
       "rsi14": 57.9,
-      "avgDailyVolume": 42622139,
+      "avgDailyVolume": 42487501,
       "buyLevel": 257.05,
       "bidLevel": 256.52,
       "sellLevel": 284.33,
